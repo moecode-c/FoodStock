@@ -150,3 +150,6 @@
 .logo__word { font-family: var(--serif); font-size: 21px; font-weight: 600; letter-spacing: -0.03em; color: var(--ink); }
 .logo--light { color: var(--olive-tint); --logo-fg: var(--olive); }
 .logo--light .logo__word { color: var(--paper); }
+
+.table td.mono, .table td .mono { white-space: nowrap; }
+@media print { .toasts { display: none !important; } }

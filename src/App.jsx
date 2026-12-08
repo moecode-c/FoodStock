@@ -2,7 +2,8 @@ import './styles/tokens.css';
 import './styles/base.css';
 import './styles/components.css';
 import './styles/store.css';
-import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import './styles/console.css';
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { AuthProvider } from './store/auth.jsx';
 import { ToastProvider } from './components/Toasts.jsx';
 import ScrollToTop from './components/ScrollToTop.jsx';
@@ -19,6 +20,11 @@ import Register from './pages/store/Register.jsx';
 import Orders from './pages/store/Orders.jsx';
 import OrderDetail from './pages/store/OrderDetail.jsx';
 import Account from './pages/store/Account.jsx';
+import ConsoleLayout from './layouts/ConsoleLayout.jsx';
+import ConsoleOrders from './pages/console/Orders.jsx';
+import ConsoleOrder from './pages/console/Order.jsx';
+import Inventory from './pages/console/Inventory.jsx';
+import Products from './pages/console/Products.jsx';
 
 export default function App() {
   return (
@@ -29,6 +35,14 @@ export default function App() {
           <Routes>
             <Route path="login" element={<Login />} />
             <Route path="register" element={<Register />} />
+            <Route path="console" element={<RequireRole roles={['admin', 'warehouse', 'agent']}><ConsoleLayout /></RequireRole>}>
+              <Route index element={<Navigate to="/console/orders" replace />} />
+              <Route path="orders" element={<RequireRole roles={['admin', 'warehouse']}><ConsoleOrders /></RequireRole>} />
+              <Route path="orders/:id" element={<RequireRole roles={['admin', 'warehouse']}><ConsoleOrder /></RequireRole>} />
+              <Route path="inventory" element={<RequireRole roles={['admin', 'warehouse']}><Inventory /></RequireRole>} />
+              <Route path="products" element={<RequireRole roles={['admin', 'warehouse']}><Products /></RequireRole>} />
+              <Route path="*" element={<Navigate to="/console" replace />} />
+            </Route>
             <Route element={<StoreLayout />}>
               <Route index element={<Home />} />
               <Route path="shop" element={<Shop />} />
