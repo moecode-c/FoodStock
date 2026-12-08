@@ -1,0 +1,38 @@
+:root {
+  /* Paper & ink */
+  --paper: #f3efe6;
+  --paper-2: #ebe6d9;
+  --surface: #faf8f2;
+  --ink: #1c1c17;
+  --ink-2: #4a4a40;
+  --ink-3: #7b786b;
+  --line: #d6d0c0;
+  --line-soft: #e4dfd2;
+
+  /* One accent: olive */
+  --olive: #3d4a2a;
+  --olive-2: #56663b;
+  --olive-tint: #e3e5d2;
+  --olive-ink: #f3efe6;
+
+  /* Status (muted, used sparingly) */
+  --amber: #9c6d14;
+  --amber-tint: #f1e6cc;
+  --slate: #3c5670;
+  --slate-tint: #dfe5ea;
+  --rust: #a2422a;
+  --rust-tint: #f2dcd3;
+  --moss: #3f6b3a;
+  --moss-tint: #dde8d6;
+
+  --serif: 'Fraunces', 'Iowan Old Style', Georgia, serif;
+  --sans: 'Geist', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: 'Geist Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+
+  --r-sm: 3px;
+  --r: 5px;
+  --r-lg: 8px;
+
+  --shell: 1240px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
