@@ -29,6 +29,7 @@ import Overview from './pages/console/Overview.jsx';
 import Deliveries from './pages/console/Deliveries.jsx';
 import People from './pages/console/People.jsx';
 import MyDeliveries from './pages/console/MyDeliveries.jsx';
+import Reports from './pages/console/Reports.jsx';
 import { homeFor, useAuth } from './store/auth.jsx';
 
 function ConsoleHome() {
@@ -52,6 +53,7 @@ export default function App() {
               <Route path="inventory" element={<RequireRole roles={['admin', 'warehouse']}><Inventory /></RequireRole>} />
               <Route path="products" element={<RequireRole roles={['admin', 'warehouse']}><Products /></RequireRole>} />
               <Route path="deliveries" element={<RequireRole roles={['admin']}><Deliveries /></RequireRole>} />
+              <Route path="reports" element={<RequireRole roles={['admin']}><Reports /></RequireRole>} />
               <Route path="people" element={<RequireRole roles={['admin']}><People /></RequireRole>} />
               <Route path="my-deliveries" element={<RequireRole roles={['agent']}><MyDeliveries /></RequireRole>} />
               <Route path="*" element={<Navigate to="/console" replace />} />

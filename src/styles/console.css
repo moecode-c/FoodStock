@@ -235,3 +235,13 @@
   .hbars li { grid-template-columns: 110px 1fr 84px; }
 }
 @media (max-width: 860px) { .console { background: var(--paper); } }
+
+/* ---------- Reports ---------- */
+.rblock { margin-bottom: 20px; }
+.rgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.print-title { font-family: var(--serif); font-size: 18pt; margin-bottom: 12px; }
+@media (max-width: 1100px) { .rgrid { grid-template-columns: 1fr; } }
+@media print {
+  .side, .ctop { display: none !important; }
+  .reports .cpanel, .reports .stats, .reports .table-wrap { break-inside: avoid; background: #fff; }
+}
