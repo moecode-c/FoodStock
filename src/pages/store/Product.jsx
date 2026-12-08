@@ -9,6 +9,7 @@ import { useCart } from '../../store/selectors.js';
 import { addToCart } from '../../store/actions.js';
 import { img } from '../../lib/img.js';
 import NotFound from './NotFound.jsx';
+import { FadeImg } from '../../components/Motion.jsx';
 
 export default function Product() {
   const { id } = useParams();
@@ -45,7 +46,7 @@ export default function Product() {
       </nav>
       <div className="pdp">
         <div className="pdp__media">
-          <img src={img(product.image, 1100, 1000)} alt={product.name} />
+          <FadeImg key={product.id} src={img(product.image, 1100, 1000)} alt={product.name} />
         </div>
         <div className="pdp__info">
           <p className="eyebrow">{category.name}</p>

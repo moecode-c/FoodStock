@@ -100,7 +100,9 @@ export default function ConsoleLayout() {
           </div>
         </header>
         <main className="console__body">
-          <Outlet />
+          <div key={location.pathname} className="route-fade">
+            <Outlet />
+          </div>
         </main>
       </div>
     </div>

@@ -3,6 +3,7 @@ import './styles/base.css';
 import './styles/components.css';
 import './styles/store.css';
 import './styles/console.css';
+import './styles/motion.css';
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { AuthProvider } from './store/auth.jsx';
 import { ToastProvider } from './components/Toasts.jsx';

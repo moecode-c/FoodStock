@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation, useNavigate, useSearchParams } from 'react-router-dom';
 import { Search, ShoppingBag, User, LayoutDashboard, Menu, X } from 'lucide-react';
 import { Logo } from '../components/ui/index.jsx';
@@ -36,6 +36,18 @@ export default function StoreLayout() {
   const categories = useDb((d) => d.categories);
   const [open, setOpen] = useState(false);
   const location = useLocation();
+  const [bump, setBump] = useState(false);
+  const lastCount = useRef(count);
+  useEffect(() => {
+    if (count > lastCount.current) {
+      setBump(false);
+      const t = requestAnimationFrame(() => setBump(true));
+      lastCount.current = count;
+      return () => cancelAnimationFrame(t);
+    }
+    lastCount.current = count;
+    return undefined;
+  }, [count]);
   useEffect(() => {
     setOpen(false);
   }, [location.pathname, location.search]);
@@ -74,7 +86,12 @@ export default function StoreLayout() {
             <Link to={user ? (user.role === 'customer' ? '/account' : '/console') : '/login'} className="icon-btn" aria-label="Account">
               <User size={19} />
             </Link>
-            <Link to="/cart" className="basket" aria-label={`Basket, ${count} items`}>
+            <Link
+              to="/cart"
+              className={`basket ${bump ? 'basket--bump' : ''}`}
+              onAnimationEnd={() => setBump(false)}
+              aria-label={`Basket, ${count} items`}
+            >
               <ShoppingBag size={18} />
               <span className="basket__label">Basket</span>
               <span className="basket__count mono">{count}</span>
@@ -93,7 +110,9 @@ export default function StoreLayout() {
       </header>
 
       <main className="store__main">
-        <Outlet />
+        <div key={location.pathname} className={location.pathname === '/' ? '' : 'route-fade'}>
+          <Outlet />
+        </div>
       </main>
 
       <footer className="footer no-print">

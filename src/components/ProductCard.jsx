@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Plus } from 'lucide-react';
 import { Price, Stepper } from './ui/index.jsx';
+import { FadeImg } from './Motion.jsx';
 import { img } from '../lib/img.js';
 import { addToCart, setCartQty } from '../store/actions.js';
 import { useCart } from '../store/selectors.js';
@@ -30,7 +31,7 @@ export default function ProductCard({ product }) {
   return (
     <article className={`card ${out ? 'card--out' : ''}`}>
       <Link to={`/product/${product.id}`} className="card__media">
-        <img src={img(product.image, 520, 420)} alt={product.name} loading="lazy" />
+        <FadeImg src={img(product.image, 520, 420)} alt={product.name} loading="lazy" />
         {out && <span className="card__flag">Sold out</span>}
       </Link>
       <div className="card__body">

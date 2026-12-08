@@ -27,7 +27,7 @@ export default function OrderProgress({ order }) {
         const state = i < current || order.status === 'delivered' ? 'done' : i === current ? 'now' : 'next';
         const at = state !== 'next' ? reached(s) : null;
         return (
-          <li key={s} className={`progress__step progress__step--${state}`}>
+          <li key={s} className={`progress__step progress__step--${state}`} style={{ '--i': i }}>
             <span className="progress__dot">{state === 'done' ? <Check size={13} strokeWidth={3} /> : <span />}</span>
             <span className="progress__label">{STATUS_LABEL[s]}</span>
             <span className="progress__time mono">{at ? dateTime(at) : '—'}</span>
