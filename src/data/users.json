@@ -1,0 +1,200 @@
+[
+  {
+    "addresses": [],
+    "active": true,
+    "createdAt": "2026-09-01T10:00:00.000Z",
+    "id": "u1",
+    "role": "admin",
+    "name": "Laila Mansour",
+    "email": "admin@foodstock.eg",
+    "password": "admin123",
+    "phone": "01001234501"
+  },
+  {
+    "addresses": [],
+    "active": true,
+    "createdAt": "2026-09-04T10:00:00.000Z",
+    "id": "u2",
+    "role": "warehouse",
+    "name": "Karim Adel",
+    "email": "karim@foodstock.eg",
+    "password": "warehouse123",
+    "phone": "01001234502"
+  },
+  {
+    "addresses": [],
+    "active": true,
+    "createdAt": "2026-09-07T10:00:00.000Z",
+    "id": "u3",
+    "role": "warehouse",
+    "name": "Hana Fawzy",
+    "email": "hana@foodstock.eg",
+    "password": "warehouse123",
+    "phone": "01001234503"
+  },
+  {
+    "addresses": [],
+    "active": true,
+    "createdAt": "2026-09-10T10:00:00.000Z",
+    "id": "u4",
+    "role": "agent",
+    "name": "Youssef Samir",
+    "email": "youssef@foodstock.eg",
+    "password": "agent123",
+    "phone": "01001234504"
+  },
+  {
+    "addresses": [],
+    "active": true,
+    "createdAt": "2026-09-13T10:00:00.000Z",
+    "id": "u5",
+    "role": "agent",
+    "name": "Mostafa Gamal",
+    "email": "mostafa@foodstock.eg",
+    "password": "agent123",
+    "phone": "01001234505"
+  },
+  {
+    "addresses": [],
+    "active": true,
+    "createdAt": "2026-09-16T10:00:00.000Z",
+    "id": "u6",
+    "role": "agent",
+    "name": "Tarek Nabil",
+    "email": "tarek@foodstock.eg",
+    "password": "agent123",
+    "phone": "01001234506"
+  },
+  {
+    "addresses": [
+      {
+        "id": "a1",
+        "label": "Home",
+        "line1": "14 Baghdad Street",
+        "building": "14",
+        "floor": "3",
+        "apartment": "7",
+        "zoneId": "heliopolis",
+        "notes": "Ring twice"
+      }
+    ],
+    "active": true,
+    "createdAt": "2026-09-19T10:00:00.000Z",
+    "id": "u7",
+    "role": "customer",
+    "name": "Salma Ibrahim",
+    "email": "salma@example.com",
+    "password": "customer123",
+    "phone": "01112345601"
+  },
+  {
+    "addresses": [
+      {
+        "id": "a2",
+        "label": "Home",
+        "line1": "22 Road 9",
+        "building": "22",
+        "floor": "1",
+        "apartment": "2",
+        "zoneId": "maadi",
+        "notes": ""
+      }
+    ],
+    "active": true,
+    "createdAt": "2026-09-22T10:00:00.000Z",
+    "id": "u8",
+    "role": "customer",
+    "name": "Ahmed Farouk",
+    "email": "ahmed@example.com",
+    "password": "customer123",
+    "phone": "01112345602"
+  },
+  {
+    "addresses": [
+      {
+        "id": "a3",
+        "label": "Flat",
+        "line1": "5 Brazil Street",
+        "building": "5",
+        "floor": "6",
+        "apartment": "12",
+        "zoneId": "zamalek",
+        "notes": "Doorman has a key"
+      }
+    ],
+    "active": true,
+    "createdAt": "2026-09-25T10:00:00.000Z",
+    "id": "u9",
+    "role": "customer",
+    "name": "Mariam Khaled",
+    "email": "mariam@example.com",
+    "password": "customer123",
+    "phone": "01112345603"
+  },
+  {
+    "addresses": [
+      {
+        "id": "a4",
+        "label": "Home",
+        "line1": "31 Abbas El Akkad",
+        "building": "31",
+        "floor": "4",
+        "apartment": "9",
+        "zoneId": "nasr",
+        "notes": ""
+      }
+    ],
+    "active": true,
+    "createdAt": "2026-09-28T10:00:00.000Z",
+    "id": "u10",
+    "role": "customer",
+    "name": "Omar Sherif",
+    "email": "omar@example.com",
+    "password": "customer123",
+    "phone": "01112345604"
+  },
+  {
+    "addresses": [
+      {
+        "id": "a5",
+        "label": "Home",
+        "line1": "8 Mesaha Square",
+        "building": "8",
+        "floor": "2",
+        "apartment": "4",
+        "zoneId": "dokki",
+        "notes": ""
+      }
+    ],
+    "active": true,
+    "createdAt": "2026-10-01T10:00:00.000Z",
+    "id": "u11",
+    "role": "customer",
+    "name": "Nadia Hosny",
+    "email": "nadia@example.com",
+    "password": "customer123",
+    "phone": "01112345605"
+  },
+  {
+    "addresses": [
+      {
+        "id": "a6",
+        "label": "Office",
+        "line1": "3 Qasr El Nil Street",
+        "building": "3",
+        "floor": "5",
+        "apartment": "501",
+        "zoneId": "downtown",
+        "notes": "Weekdays only"
+      }
+    ],
+    "active": true,
+    "createdAt": "2026-10-04T10:00:00.000Z",
+    "id": "u12",
+    "role": "customer",
+    "name": "Rami Aziz",
+    "email": "rami@example.com",
+    "password": "customer123",
+    "phone": "01112345606"
+  }
+]

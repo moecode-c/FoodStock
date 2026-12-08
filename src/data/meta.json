@@ -1,0 +1,39 @@
+{
+  "seedAnchor": "2026-12-08T12:00:00.000Z",
+  "zones": [
+    {
+      "id": "downtown",
+      "name": "Downtown & Garden City",
+      "fee": 25
+    },
+    {
+      "id": "zamalek",
+      "name": "Zamalek",
+      "fee": 30
+    },
+    {
+      "id": "dokki",
+      "name": "Dokki & Mohandessin",
+      "fee": 30
+    },
+    {
+      "id": "heliopolis",
+      "name": "Heliopolis",
+      "fee": 35
+    },
+    {
+      "id": "nasr",
+      "name": "Nasr City",
+      "fee": 35
+    },
+    {
+      "id": "maadi",
+      "name": "Maadi",
+      "fee": 40
+    }
+  ],
+  "warehouse": {
+    "name": "FoodStock Warehouse",
+    "address": "Plot 17, Industrial Zone, Obour City"
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "produce",
+    "name": "Fruit & Vegetables",
+    "blurb": "Picked this week, from Delta farms and Obour market."
+  },
+  {
+    "id": "dairy",
+    "name": "Dairy & Eggs",
+    "blurb": "Kept at 4°C from our cold room to your door."
+  },
+  {
+    "id": "bakery",
+    "name": "Bakery",
+    "blurb": "Baked overnight, delivered the same morning."
+  },
+  {
+    "id": "meat",
+    "name": "Meat & Seafood",
+    "blurb": "Butchered and packed to order."
+  },
+  {
+    "id": "pantry",
+    "name": "Pantry",
+    "blurb": "Rice, oil, grains and the things you run out of."
+  },
+  {
+    "id": "drinks",
+    "name": "Drinks",
+    "blurb": "Juice, water, coffee and tea."
+  },
+  {
+    "id": "snacks",
+    "name": "Snacks & Sweets",
+    "blurb": "For the afternoon slump."
+  }
+]
