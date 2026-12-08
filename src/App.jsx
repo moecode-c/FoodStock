@@ -11,6 +11,9 @@ import Home from './pages/store/Home.jsx';
 import Shop from './pages/store/Shop.jsx';
 import Product from './pages/store/Product.jsx';
 import NotFound from './pages/store/NotFound.jsx';
+import Cart from './pages/store/Cart.jsx';
+import Checkout from './pages/store/Checkout.jsx';
+import RequireRole from './components/RequireRole.jsx';
 
 export default function App() {
   return (
@@ -23,6 +26,8 @@ export default function App() {
               <Route index element={<Home />} />
               <Route path="shop" element={<Shop />} />
               <Route path="product/:id" element={<Product />} />
+              <Route path="cart" element={<Cart />} />
+              <Route path="checkout" element={<RequireRole roles={['customer']}><Checkout /></RequireRole>} />
               <Route path="*" element={<NotFound />} />
             </Route>
           </Routes>
