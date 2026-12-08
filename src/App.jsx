@@ -25,6 +25,16 @@ import ConsoleOrders from './pages/console/Orders.jsx';
 import ConsoleOrder from './pages/console/Order.jsx';
 import Inventory from './pages/console/Inventory.jsx';
 import Products from './pages/console/Products.jsx';
+import Overview from './pages/console/Overview.jsx';
+import Deliveries from './pages/console/Deliveries.jsx';
+import People from './pages/console/People.jsx';
+import MyDeliveries from './pages/console/MyDeliveries.jsx';
+import { homeFor, useAuth } from './store/auth.jsx';
+
+function ConsoleHome() {
+  const { user } = useAuth();
+  return user.role === 'admin' ? <Overview /> : <Navigate to={homeFor(user)} replace />;
+}
 
 export default function App() {
   return (
@@ -36,11 +46,14 @@ export default function App() {
             <Route path="login" element={<Login />} />
             <Route path="register" element={<Register />} />
             <Route path="console" element={<RequireRole roles={['admin', 'warehouse', 'agent']}><ConsoleLayout /></RequireRole>}>
-              <Route index element={<Navigate to="/console/orders" replace />} />
+              <Route index element={<ConsoleHome />} />
               <Route path="orders" element={<RequireRole roles={['admin', 'warehouse']}><ConsoleOrders /></RequireRole>} />
               <Route path="orders/:id" element={<RequireRole roles={['admin', 'warehouse']}><ConsoleOrder /></RequireRole>} />
               <Route path="inventory" element={<RequireRole roles={['admin', 'warehouse']}><Inventory /></RequireRole>} />
               <Route path="products" element={<RequireRole roles={['admin', 'warehouse']}><Products /></RequireRole>} />
+              <Route path="deliveries" element={<RequireRole roles={['admin']}><Deliveries /></RequireRole>} />
+              <Route path="people" element={<RequireRole roles={['admin']}><People /></RequireRole>} />
+              <Route path="my-deliveries" element={<RequireRole roles={['agent']}><MyDeliveries /></RequireRole>} />
               <Route path="*" element={<Navigate to="/console" replace />} />
             </Route>
             <Route element={<StoreLayout />}>
